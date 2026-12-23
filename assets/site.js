@@ -1,3 +1,8 @@
+// Shared journey menu, including project detail pages.
+document.querySelectorAll('.journey-panel .nav-panel-list').forEach(list => {
+  if (!list.querySelector('[href="teaching.html"]')) list.insertAdjacentHTML('beforeend', '<a class="nav-panel-item" href="teaching.html"><span class="nav-icon">◇</span><span><strong>Teaching</strong><small>Interactive labs &amp; lectures</small></span><b>↗</b></a>');
+  if (location.pathname.endsWith('/teaching.html')) list.lastElementChild.setAttribute('aria-current','page');
+});
 (() => {
   const d = document;
   const body=d.body;
@@ -373,7 +378,7 @@ document.querySelectorAll('video[data-demo-video]').forEach(video=>{
   const script=document.createElement('script');
   script.dataset.portfolioI18n='';
   const siteAsset=document.querySelector('script[src*="assets/site.js"]');
-  script.src=new URL('i18n-ar.js?v=20261124-editorial-ar-v1',siteAsset?.src || document.currentScript?.src || document.baseURI).href;
+  script.src=new URL('i18n-ar.js?v=teaching-1',siteAsset?.src || document.currentScript?.src || document.baseURI).href;
   script.async=false;
   document.body.appendChild(script);
 })();

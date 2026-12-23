@@ -36,6 +36,7 @@ const pageTitles = {
   "Smart Gas Safety":"نظام أمان الغاز الذكي",
   "Achievements":"الإنجازات"
 };
+Object.assign(translations,{"Teaching":"التدريس","Teaching & Learning":"التدريس والتعلّم","Interactive labs & lectures":"تجارب ومحاضرات تفاعلية","Swipe through seven different worlds. Every card takes you to its own page.":"تصفّح المجالات السبعة، وانتقل من كل بطاقة إلى صفحة تستعرض تفاصيلها.","Learn by doing":"التعلّم بالتطبيق","Peer tutoring":"تعليم الزملاء","Explore software engineering through interactive labs and sample lectures.":"استكشف هندسة البرمجيات من خلال التجارب التفاعلية والمحاضرات النموذجية.","Six labs":"ست تجارب","Three lectures":"ثلاث محاضرات","Open Teaching ↗":"استكشف التدريس ↗","Open Teaching":"استكشف التدريس"});
 const original = new WeakMap();
 let current = "en";
 const STORAGE = "malak-preferred-language";
